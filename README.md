@@ -27,6 +27,12 @@ To print, merge the holder with the body in the slicer:
    so it overlaps the 2.5 mm floor slightly and fuses to it.
 3. Put the spring end over the `Pocket004` cutout.
 
+[`VTX_Cooler.3mf`](VTX_Cooler.3mf) is the Bambu Studio project from the first
+print attempt, with the holder already merged into the body. Because it
+contains the holder's mesh, this file is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not
+GPL-3.0.
+
 ## License
 
 GPL-3.0. See [LICENSE](LICENSE).
