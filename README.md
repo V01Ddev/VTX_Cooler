@@ -6,6 +6,26 @@ cell is boosted to drive the fan, recharged through an onboard charging
 board, and switched on and off with a power switch.
 
 The enclosure is modelled in FreeCAD: [`VTX Cooler.FCStd`](VTX%20Cooler.FCStd).
+It has two parts, exported for printing as
+[`VTX Cooler-Body.stl`](VTX%20Cooler-Body.stl) and
+[`VTX Cooler-Lid.stl`](VTX%20Cooler-Lid.stl).
+
+## Battery holder
+
+The 18650 holder is not modelled here. It is the
+[EZ 18650 charging tray with printed spring](https://www.printables.com/model/34002-ez-18650-charging-trays-with-printed-spring)
+from Printables, licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Because
+that license is not compatible with GPL-3.0, its STL is not included in this
+repository: download it from the link above.
+
+To print, merge the holder with the body in the slicer:
+
+1. Load `VTX Cooler-Body.stl` and the holder STL as one object with two parts.
+2. Rotate the holder 90° and stand it on the case floor, in the corner where
+   `Pocket004` cuts through the floor. The holder's bottom sits at z = 2.2 mm,
+   so it overlaps the 2.5 mm floor slightly and fuses to it.
+3. Put the spring end over the `Pocket004` cutout.
 
 ## License
 
