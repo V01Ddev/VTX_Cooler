@@ -10,6 +10,12 @@ It has two parts, exported for printing as
 [`VTX Cooler-Body.stl`](VTX%20Cooler-Body.stl) and
 [`VTX Cooler-Lid.stl`](VTX%20Cooler-Lid.stl).
 
+![Body and lid on the print plate, with the battery holder merged into the body](docs/images/print-plate.png)
+
+![Top view of the print plate, showing the holder's printed spring over the floor cutout](docs/images/print-plate-top.png)
+
+Both images are Bambu Studio renders of [`VTX_Cooler.3mf`](VTX_Cooler.3mf).
+
 ## Battery holder
 
 The 18650 holder is not modelled here. It is the
