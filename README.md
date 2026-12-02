@@ -5,6 +5,16 @@ around the DJI O4 Air Unit Lite. It runs off a single 18650 cell. The 3.7 V
 cell is boosted to drive the fan, recharged through an onboard charging
 board, and switched on and off with a power switch.
 
+![The finished cooler with the lid on, showing the hexagonal fan grille](docs/images/4.jpg)
+
+## Photos
+
+| Inside, wired up | Air outlet and power switch | USB-C charging port |
+| :---: | :---: | :---: |
+| ![Lid off: the 18650 cell in its printed holder, the blower fan, and the charging and boost board](docs/images/1.jpg) | ![The fan's air outlet and the slide power switch in the case wall](docs/images/2.jpg) | ![The charging board's USB-C port through the case wall](docs/images/3.jpg) |
+
+## Model
+
 The enclosure is modelled in FreeCAD: [`VTX Cooler.FCStd`](VTX%20Cooler.FCStd).
 It has two parts, exported for printing as
 [`VTX Cooler-Body.stl`](VTX%20Cooler-Body.stl) and
