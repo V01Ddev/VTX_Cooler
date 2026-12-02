@@ -1,2 +1,6 @@
 # FreeCAD backup files
 *.FCBak
+
+# Reference files (holder is CC BY-NC-SA, photo is embedded in the FCStd)
+18650-ref.stl
+IMG_20261202_015451.jpg
