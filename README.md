@@ -14,7 +14,7 @@ It has two parts, exported for printing as
 
 The 18650 holder is not modelled here. It is the
 [EZ 18650 charging tray with printed spring](https://www.printables.com/model/34002-ez-18650-charging-trays-with-printed-spring)
-from Printables, licensed under
+by [FiveAngle](https://www.printables.com/@FiveAngle) on Printables, licensed under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Because
 that license is not compatible with GPL-3.0, its STL is not included in this
 repository: download it from the link above.
