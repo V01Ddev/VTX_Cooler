@@ -13,6 +13,26 @@ board, and switched on and off with a power switch.
 | :---: | :---: | :---: |
 | ![Lid off: the 18650 cell in its printed holder, the blower fan, and the charging and boost board](docs/images/1.jpg) | ![The fan's air outlet and the slide power switch in the case wall](docs/images/2.jpg) | ![The charging board's USB-C port through the case wall](docs/images/3.jpg) |
 
+## Parts
+
+- 1 × 18650 Li-ion cell
+- 1 × 1S charge and step-up board, USB-C variant (J5019)
+- 1 × slide switch (SPDT)
+- 1 × blower fan
+- 2 × M3 screws and nuts, to hold the fan
+- Red and black wire
+
+## Wiring
+
+![Wiring diagram: the 18650 cell to BAT+ and BAT−, VOUT+ through the slide switch to the fan's +, VOUT− to the fan's −](docs/wiring.drawio.svg)
+
+The switch is in the fan's positive lead, so it turns off only the fan. The
+cell still charges over USB-C with the switch off. Before you connect the fan,
+turn the board's trimpot to set VOUT to the fan's rated voltage.
+
+To edit the diagram, open [`docs/wiring.drawio.svg`](docs/wiring.drawio.svg)
+in draw.io. The diagram is embedded in the SVG.
+
 ## Model
 
 The enclosure is modelled in FreeCAD: [`VTX Cooler.FCStd`](VTX%20Cooler.FCStd).
